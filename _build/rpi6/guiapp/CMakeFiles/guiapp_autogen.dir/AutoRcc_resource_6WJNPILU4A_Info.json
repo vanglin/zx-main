@@ -1,0 +1,26 @@
+{
+	"BUILD_DIR" : "/data/zhenxue/workspace/main/_build/rpi6/guiapp/guiapp_autogen",
+	"CMAKE_BINARY_DIR" : "/data/zhenxue/workspace/main/_build/rpi6/guiapp",
+	"CMAKE_CURRENT_BINARY_DIR" : "/data/zhenxue/workspace/main/_build/rpi6/guiapp",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/data/zhenxue/workspace/main/guiapp",
+	"CMAKE_SOURCE_DIR" : "/data/zhenxue/workspace/main/guiapp",
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "/data/zhenxue/workspace/main/_build/rpi6/guiapp/guiapp_autogen/include",
+	"INPUTS" : 
+	[
+		"/data/zhenxue/workspace/main/guiapp/resource/svg/logo.svg",
+		"/data/zhenxue/workspace/main/guiapp/resource/svg/settings.svg",
+		"/data/zhenxue/workspace/main/guiapp/resource/svg/close.svg",
+		"/data/zhenxue/workspace/main/guiapp/resource/svg/camera.svg"
+	],
+	"LOCK_FILE" : "/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/guiapp_autogen.dir/AutoRcc_resource_6WJNPILU4A_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "resource" ],
+	"OUTPUT_CHECKSUM" : "6WJNPILU4A",
+	"OUTPUT_NAME" : "qrc_resource.cpp",
+	"RCC_EXECUTABLE" : "/data/zhenxue/workspace/os/_build/rpi6/qt/build-host/qtbase/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/guiapp_autogen.dir/AutoRcc_resource_6WJNPILU4A_Used.txt",
+	"SOURCE" : "/data/zhenxue/workspace/main/guiapp/resource/resource.qrc",
+	"VERBOSITY" : 0
+}

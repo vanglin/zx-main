@@ -1,0 +1,9 @@
+-rootPath
+/data/zhenxue/workspace/main/guiapp
+-cmake-output
+-output-file
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/qml_imports/guiapp_build.cmake
+-importPath
+/data/zhenxue/workspace/main/_build/rpi6/guiapp
+-importPath
+/data/zhenxue/workspace/os/_build/rpi6/rootfs/qml

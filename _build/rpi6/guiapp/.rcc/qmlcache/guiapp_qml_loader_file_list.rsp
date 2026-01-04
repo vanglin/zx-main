@@ -1,0 +1,7 @@
+--resource
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/rcc/qmake_UI.qrc
+--resource
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/rcc/guiapp_raw_qml_0.qrc
+--resource
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/rcc/guiapp_raw_res_0.qrc
+/UI/ui/qml/main.qml

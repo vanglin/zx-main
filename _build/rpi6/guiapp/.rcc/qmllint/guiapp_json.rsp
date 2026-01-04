@@ -1,0 +1,14 @@
+--bare
+-I
+/data/zhenxue/workspace/main/_build/rpi6/guiapp
+-I
+/data/zhenxue/workspace/os/_build/rpi6/rootfs/qml
+--resource
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/rcc/qmake_UI.qrc
+--resource
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/rcc/guiapp_raw_qml_0.qrc
+--resource
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/rcc/guiapp_raw_res_0.qrc
+/data/zhenxue/workspace/main/guiapp/ui/qml/main.qml
+--json
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/guiapp_qmllint.json

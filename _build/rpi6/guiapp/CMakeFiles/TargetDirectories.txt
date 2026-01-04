@@ -1,0 +1,6 @@
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/guiapp.dir
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/guiapp_qmlimportscan.dir
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/edit_cache.dir
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/rebuild_cache.dir
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/guiapp_autogen_timestamp_deps.dir
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/guiapp_autogen.dir

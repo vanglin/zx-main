@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/Theme">
+    <file alias="qmldir">/data/zhenxue/workspace/main/_build/rpi6/guiapp/qmldir</file>
+  </qresource>
+</RCC>
+

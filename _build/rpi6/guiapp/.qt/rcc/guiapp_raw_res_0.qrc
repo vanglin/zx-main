@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/UI/">
+    <file alias="ui/theme/color.js">/data/zhenxue/workspace/main/guiapp/ui/theme/color.js</file>
+    <file alias="ui/theme/size.js">/data/zhenxue/workspace/main/guiapp/ui/theme/size.js</file>
+  </qresource>
+</RCC>
+

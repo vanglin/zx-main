@@ -1,0 +1,102 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:228 (message)"
+      - "CMakeLists.txt:67 (project)"
+    message: |
+      The target system is: Linux -  - aarch64
+      The host system is: Linux - 5.15.167.4-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:67 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/aarch64-linux-gnu-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:99 (CHECK_CXX_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "/usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/Qt6Dependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
+      - "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/Qt6Config.cmake:172 (include)"
+      - "CMakeLists.txt:73 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/CMakeScratch/TryCompile-TOyPW0"
+      binary: "/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/CMakeScratch/TryCompile-TOyPW0"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6;/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/3rdparty/kwin"
+      CMAKE_SYSROOT: "/data/zhenxue/workspace/os/_build/rpi6/rootfs"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/CMakeScratch/TryCompile-TOyPW0'
+        
+        Run Build Command(s): /usr/bin/ninja -v cmTC_39512
+        [1/2] /usr/bin/aarch64-linux-gnu-g++ --sysroot=/data/zhenxue/workspace/os/_build/rpi6/rootfs -DCMAKE_HAVE_LIBC_PTHREAD  -std=c++17 -o CMakeFiles/cmTC_39512.dir/src.cxx.o -c /data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/CMakeScratch/TryCompile-TOyPW0/src.cxx
+        [2/2] : && /usr/bin/aarch64-linux-gnu-g++ --sysroot=/data/zhenxue/workspace/os/_build/rpi6/rootfs   CMakeFiles/cmTC_39512.dir/src.cxx.o -o cmTC_39512   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/FindWrapAtomic.cmake:36 (check_cxx_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:35 (_qt_internal_find_third_party_dependencies)"
+      - "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:42 (include)"
+      - "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/Qt6Config.cmake:233 (find_package)"
+      - "CMakeLists.txt:73 (find_package)"
+    checks:
+      - "Performing Test HAVE_STDATOMIC"
+    directories:
+      source: "/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/CMakeScratch/TryCompile-xOsIIK"
+      binary: "/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/CMakeScratch/TryCompile-xOsIIK"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6;/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;/data/zhenxue/workspace/os/_build/rpi6/rootfs/lib/cmake/Qt6/3rdparty/kwin"
+      CMAKE_SYSROOT: "/data/zhenxue/workspace/os/_build/rpi6/rootfs"
+    buildResult:
+      variable: "HAVE_STDATOMIC"
+      cached: true
+      stdout: |
+        Change Dir: '/data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/CMakeScratch/TryCompile-xOsIIK'
+        
+        Run Build Command(s): /usr/bin/ninja -v cmTC_3a9d0
+        [1/2] /usr/bin/aarch64-linux-gnu-g++ --sysroot=/data/zhenxue/workspace/os/_build/rpi6/rootfs -DHAVE_STDATOMIC  -std=c++17 -o CMakeFiles/cmTC_3a9d0.dir/src.cxx.o -c /data/zhenxue/workspace/main/_build/rpi6/guiapp/CMakeFiles/CMakeScratch/TryCompile-xOsIIK/src.cxx
+        [2/2] : && /usr/bin/aarch64-linux-gnu-g++ --sysroot=/data/zhenxue/workspace/os/_build/rpi6/rootfs   CMakeFiles/cmTC_3a9d0.dir/src.cxx.o -o cmTC_3a9d0   && :
+        
+      exitCode: 0
+...

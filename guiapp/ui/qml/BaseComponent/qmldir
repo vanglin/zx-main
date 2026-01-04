@@ -1,0 +1,8 @@
+module BaseComponent
+
+MyText 1.0 MyText.qml
+MyCamera 1.0 MyCamera.qml
+MySettings 1.0 MySettings.qml
+MyButton 1.0 MyButton.qml
+
+depends QtQuick 6.10

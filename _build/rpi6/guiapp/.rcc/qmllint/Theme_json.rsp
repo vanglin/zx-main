@@ -1,0 +1,11 @@
+--bare
+-I
+/data/zhenxue/workspace/os/_build/rpi6/rootfs/qml
+--resource
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/rcc/qmake_Theme.qrc
+--resource
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/.qt/rcc/Theme_raw_qml_0.qrc
+/data/zhenxue/workspace/main/guiapp/ui/theme/color.js
+/data/zhenxue/workspace/main/guiapp/ui/theme/size.js
+--json
+/data/zhenxue/workspace/main/_build/rpi6/guiapp/Theme_qmllint.json

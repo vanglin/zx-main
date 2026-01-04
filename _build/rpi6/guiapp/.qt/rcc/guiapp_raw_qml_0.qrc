@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/UI/">
+    <file alias="ui/qml/main.qml">/data/zhenxue/workspace/main/guiapp/ui/qml/main.qml</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,7 @@
+var SCREEN_WIDTH = 1024;
+var SCREEN_HEIGHT = 600;
+var MAIN_BUTTON_WIDTH = 64;
+var MAIN_BUTTON_HEIGHT = MAIN_BUTTON_WIDTH;
+
+var titleFontSize = 40;
+var iconFontSize = 20;

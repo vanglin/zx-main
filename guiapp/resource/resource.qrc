@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/source">
+        <file>svg/logo.svg</file>
+        <file>svg/close.svg</file>
+        <file>svg/camera.svg</file>
+        <file>svg/settings.svg</file>
+    </qresource>
+</RCC>

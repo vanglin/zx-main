@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/MyApp/">
+    <file alias="ui/resource.qrc">/data/zhenxue/workspace/main/guiapp/ui/resource.qrc</file>
+    <file alias="MODULE_TARGET">/data/zhenxue/workspace/main/guiapp/MODULE_TARGET</file>
+    <file alias="guiapp_modules_target">/data/zhenxue/workspace/main/guiapp/guiapp_modules_target</file>
+  </qresource>
+</RCC>
+

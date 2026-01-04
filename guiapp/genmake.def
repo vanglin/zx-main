@@ -1,0 +1,15 @@
+p = program('guiapp')
+
+p.library = [
+    'qt',
+]
+
+m = p.module('guiapp')
+
+m.source = [
+
+]
+
+m.warning = [
+    
+]
